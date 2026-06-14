@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c75bee"/>
+      <stop offset="1" stop-color="#a2ece4"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#2b2b30"/>
+  <path fill="url(#g)" d="M44 42H22a10 10 0 0 1-2-19.8A13 13 0 0 1 45 24a9 9 0 0 1-1 18z"/>
+  <text x="32" y="56" font-family="Rubik, sans-serif" font-size="12" font-weight="700" fill="#a2ece4" text-anchor="middle">AWS</text>
+</svg>

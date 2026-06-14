@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>שבוע — מדריך AWS לקורס מחשוב ענן</title>
+    <meta name="description" content="עמוד שבוע במדריך AWS: כל המושגים של השבוע, כל אחד עם הסבר פשוט, דוגמה מהחיים, ופרטים מלאים מהמצגת.">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;800;900&family=Heebo:wght@300;400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/themes.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages.css">
+
+    <script type="module" src="js/week.js"></script>
+</head>
+<body class="theme-default">
+    <div class="bg-layer" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="./">
+                <span class="brand-mark">AWS</span>
+                <span class="brand-name">מדריך מחשוב ענן</span>
+            </a>
+            <nav class="site-nav" aria-label="ניווט ראשי">
+                <a href="./">בית</a>
+                <a href="glossary.html">מילון מונחים</a>
+                <a href="architecture.html">ארכיטקטורה</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="week-hero">
+            <span class="week-hero-number" data-role="hero-number"></span>
+            <h1 data-role="hero-title">טוען…</h1>
+            <div class="week-hero-en" data-role="hero-en"></div>
+            <p class="week-hero-intro" data-role="hero-intro"></p>
+        </section>
+
+        <div class="week-layout">
+            <aside class="week-toc" aria-label="תוכן העניינים של השבוע">
+                <div class="week-toc-title">בשבוע הזה</div>
+                <ul id="week-toc-list" class="week-toc-list"></ul>
+            </aside>
+            <div id="week-content">
+                <div class="loading-placeholder">טוען תוכן…</div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <span><a href="./">חזרה לכל השבועות</a> · <a href="glossary.html">מילון מונחים</a></span>
+        </div>
+    </footer>
+
+    <template id="concept-card-template">
+        <article class="concept-card reveal" id="">
+            <header class="concept-card-header">
+                <div class="concept-terms">
+                    <h3 class="concept-term-he"></h3>
+                    <span class="concept-term-en"></span>
+                </div>
+                <span class="concept-badge"></span>
+            </header>
+            <p class="concept-short"></p>
+            <div class="concept-example">
+                <span class="concept-example-label">דוגמה מהחיים</span>
+                <p class="concept-example-text"></p>
+            </div>
+            <div class="concept-facts"></div>
+            <details class="concept-details">
+                <summary>פירוט מלא מהמצגת</summary>
+                <div class="concept-details-body"></div>
+                <p class="concept-source"></p>
+                <div class="concept-related"></div>
+            </details>
+        </article>
+    </template>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ארכיטקטורה — מדריך AWS לקורס מחשוב ענן</title>
+    <meta name="description" content="דיאגרמת ארכיטקטורה של AWS: איך Region, אזור זמינות, VPC, תתי-רשת ומשאבים מתחברים. כל אלמנט מקושר למושג במילון.">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;800;900&family=Heebo:wght@300;400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/themes.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages.css">
+</head>
+<body class="theme-default">
+    <div class="bg-layer" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="./">
+                <span class="brand-mark">AWS</span>
+                <span class="brand-name">מדריך מחשוב ענן</span>
+            </a>
+            <nav class="site-nav" aria-label="ניווט ראשי">
+                <a href="./">בית</a>
+                <a href="glossary.html">מילון מונחים</a>
+                <a href="architecture.html" class="is-current">ארכיטקטורה</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container arch-wrap">
+        <h1>איך הכל מתחבר</h1>
+        <p class="arch-note">
+            זו תמונה אחת של איך הרכיבים של AWS יושבים אחד בתוך השני. מתחילים מהאזור בעולם,
+            יורדים לאזור זמינות, לרשת הפרטית שלכם (VPC), לתתי-הרשת, ועד השרתים עצמם.
+            כל קופסה היא קישור למושג המלא במילון.
+        </p>
+
+        <div class="arch-diagram">
+            <a class="arch-node" href="glossary.html#cloud-services" style="align-self:start">
+                <span class="arch-node-en">Internet</span>
+                <span class="arch-node-he">המשתמשים והעולם שבחוץ</span>
+            </a>
+
+            <div class="arch-box arch-region">
+                <span class="arch-box-label">Region · אזור</span>
+                <div class="arch-subnet-row" style="margin-bottom:0.7rem">
+                    <a class="arch-node" href="glossary.html#route-53">
+                        <span class="arch-node-en">Route 53 (DNS)</span>
+                        <span class="arch-node-he">שירות שמות הדומיין</span>
+                    </a>
+                    <a class="arch-node" href="glossary.html#s3">
+                        <span class="arch-node-en">Amazon S3</span>
+                        <span class="arch-node-he">אחסון אובייקטים (ברמת האזור)</span>
+                    </a>
+                </div>
+
+                <div class="arch-box arch-az">
+                    <span class="arch-box-label">Availability Zone · אזור זמינות</span>
+
+                    <div class="arch-box arch-vpc">
+                        <span class="arch-box-label">VPC · רשת פרטית</span>
+                        <a class="arch-node" href="glossary.html#internet-gateway" style="margin-bottom:0.7rem">
+                            <span class="arch-node-en">Internet Gateway</span>
+                            <span class="arch-node-he">השער של ה-VPC לאינטרנט</span>
+                        </a>
+
+                        <div class="arch-subnet-row">
+                            <div class="arch-box arch-subnet">
+                                <span class="arch-box-label">Public Subnet · תת-רשת ציבורית</span>
+                                <div style="display:flex;flex-direction:column;gap:0.5rem">
+                                    <a class="arch-node" href="glossary.html#nat-gateway">
+                                        <span class="arch-node-en">NAT Gateway</span>
+                                        <span class="arch-node-he">יציאה לאינטרנט לרשת הפרטית</span>
+                                    </a>
+                                    <a class="arch-node" href="glossary.html#load-balancer">
+                                        <span class="arch-node-en">Load Balancer (ALB)</span>
+                                        <span class="arch-node-he">מאזן עומסים</span>
+                                    </a>
+                                    <a class="arch-node" href="glossary.html#ec2">
+                                        <span class="arch-node-en">Public EC2</span>
+                                        <span class="arch-node-he">שרת עם גישה ציבורית</span>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="arch-box arch-subnet">
+                                <span class="arch-box-label">Private Subnet · תת-רשת פרטית</span>
+                                <div style="display:flex;flex-direction:column;gap:0.5rem">
+                                    <a class="arch-node" href="glossary.html#security-group">
+                                        <span class="arch-node-en">Security Group</span>
+                                        <span class="arch-node-he">חומת אש ברמת השרת</span>
+                                    </a>
+                                    <a class="arch-node" href="glossary.html#ec2">
+                                        <span class="arch-node-en">Private EC2</span>
+                                        <span class="arch-node-he">שרת פנימי</span>
+                                    </a>
+                                    <a class="arch-node" href="glossary.html#rds">
+                                        <span class="arch-node-en">Amazon RDS</span>
+                                        <span class="arch-node-he">בסיס נתונים מנוהל</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <a class="arch-node" href="glossary.html#network-acl" style="margin-top:0.7rem">
+                            <span class="arch-node-en">Network ACL</span>
+                            <span class="arch-node-he">חומת אש ברמת תת-הרשת</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="arch-legend">
+                <span>חשבון (Account): מעטפת על הכל, עם <a href="glossary.html#iam">IAM</a> לניהול גישה ו-<a href="glossary.html#kms">KMS</a> להצפנה.</span>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <span><a href="./">חזרה לדף הבית</a> · <a href="glossary.html">מילון מונחים</a></span>
+        </div>
+    </footer>
+</body>
+</html>

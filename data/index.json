@@ -1,0 +1,26 @@
+{
+  "version": "1.0",
+  "site": { "titleHe": "מדריך AWS לענן", "titleEn": "AWS Cloud Reference" },
+  "themes": {
+    "core":       { "primary": "#c75bee", "secondary": "#8a3fb0", "accent": "#d9a6f5", "glowA": "rgba(199,91,238,0.20)", "glowB": "rgba(138,63,176,0.20)" },
+    "compute":    { "primary": "#ff9900", "secondary": "#c1670a", "accent": "#ffc777", "glowA": "rgba(255,153,0,0.18)",  "glowB": "rgba(193,103,10,0.18)" },
+    "storage":    { "primary": "#4caf72", "secondary": "#2d6a4f", "accent": "#9ae0b4", "glowA": "rgba(76,175,114,0.18)", "glowB": "rgba(45,106,79,0.18)" },
+    "database":   { "primary": "#4d8fcc", "secondary": "#2c5f8a", "accent": "#a9cdf0", "glowA": "rgba(77,143,204,0.18)", "glowB": "rgba(44,95,138,0.18)" },
+    "networking": { "primary": "#00b4d8", "secondary": "#0077b6", "accent": "#90e0ef", "glowA": "rgba(0,180,216,0.18)",  "glowB": "rgba(0,119,182,0.18)" },
+    "security":   { "primary": "#e5484d", "secondary": "#a3262a", "accent": "#ff9ea0", "glowA": "rgba(229,72,77,0.18)",  "glowB": "rgba(163,38,42,0.18)" },
+    "monitoring": { "primary": "#f4b740", "secondary": "#b9851f", "accent": "#ffe1a0", "glowA": "rgba(244,183,64,0.18)", "glowB": "rgba(185,133,31,0.18)" }
+  },
+  "weeks": [
+    { "id": "week-01",    "number": "1",    "titleHe": "מבוא לענן ומושגי יסוד", "titleEn": "Intro to Cloud & Basics", "file": "data/weeks/week-01.json",    "category": "core",       "conceptCount": 18, "status": "ready" },
+    { "id": "week-02",    "number": "2",    "titleHe": "שירותי ענן של אמזון",    "titleEn": "AWS Cloud Services",      "file": "data/weeks/week-02.json",    "category": "core",       "conceptCount": 10, "status": "ready" },
+    { "id": "week-03-04", "number": "3-4",  "titleHe": "מחשוב",                  "titleEn": "Compute",                 "file": "data/weeks/week-03-04.json", "category": "compute",    "conceptCount": 23, "status": "ready" },
+    { "id": "week-05",    "number": "5",    "titleHe": "אחסון",                  "titleEn": "Storage",                 "file": "data/weeks/week-05.json",    "category": "storage",    "conceptCount": 15, "status": "ready" },
+    { "id": "week-06",    "number": "6",    "titleHe": "רשתות",                  "titleEn": "Networking",              "file": "data/weeks/week-06.json",    "category": "networking", "conceptCount": 14, "status": "ready" },
+    { "id": "week-07",    "number": "7",    "titleHe": "בסיסי נתונים",           "titleEn": "Databases",               "file": "data/weeks/week-07.json",    "category": "database",   "conceptCount": 19, "status": "ready" },
+    { "id": "week-08",    "number": "8",    "titleHe": "ניהול זהויות (IAM)",     "titleEn": "Identity & Access (IAM)", "file": "data/weeks/week-08.json",    "category": "security",   "conceptCount": 17, "status": "ready" },
+    { "id": "week-09-10", "number": "9-10", "titleHe": "אבטחה",                  "titleEn": "Security",                "file": "data/weeks/week-09-10.json", "category": "security",   "conceptCount": 35, "status": "ready" },
+    { "id": "week-11",    "number": "11",   "titleHe": "ניטור ובקרה",            "titleEn": "Monitoring",              "file": "data/weeks/week-11.json",    "category": "monitoring", "conceptCount": 19, "status": "ready" },
+    { "id": "week-12",    "number": "12",   "titleHe": "ארכיטקטורה",             "titleEn": "Architecture",            "file": "data/weeks/week-12.json",    "category": "core",       "conceptCount": 0,  "status": "pending" },
+    { "id": "week-13",    "number": "13",   "titleHe": "חזרה והשלמות",           "titleEn": "Review",                  "file": "data/weeks/week-13.json",    "category": "core",       "conceptCount": 0,  "status": "pending" }
+  ]
+}
