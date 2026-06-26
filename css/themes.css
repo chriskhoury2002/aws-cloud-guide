@@ -41,10 +41,10 @@
     --font-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', 'Courier New', monospace;
 
     /* --- radii --- */
-    --radius-sm: 8px;
-    --radius-md: 13px;
-    --radius-lg: 18px;
-    --radius-xl: 26px;
+    --radius-sm: 0.5rem;
+    --radius-md: 0.8125rem;
+    --radius-lg: 1.125rem;
+    --radius-xl: 1.625rem;
 
     /* --- shadows --- */
     --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.35);

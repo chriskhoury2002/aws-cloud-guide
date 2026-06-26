@@ -219,7 +219,7 @@ button.chip:hover, a.chip:hover { color: var(--color-text-strong); border-color:
 /* =============== Week Grid + Cards =============== */
 .week-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(18.13rem, 1fr));
     gap: var(--space-lg);
     margin-bottom: var(--space-2xl);
 }

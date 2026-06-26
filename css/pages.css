@@ -14,7 +14,7 @@
 /* =============== Concept grid + card =============== */
 .concept-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(21.25rem, 1fr));
     gap: var(--space-lg);
     align-items: start;
 }
@@ -190,7 +190,7 @@
 .week-hero-en { font-family: var(--font-mono); color: var(--color-text-dim); font-size: 1.05rem; letter-spacing: 0.02em; }
 .week-hero-intro { margin-top: 1.1rem; max-width: 720px; color: var(--color-text-dim); line-height: 1.8; font-size: 1.05rem; }
 
-.week-layout { display: grid; grid-template-columns: 230px 1fr; gap: var(--space-xl); align-items: start; padding-bottom: var(--space-2xl); }
+.week-layout { display: grid; grid-template-columns: 14.4rem 1fr; gap: var(--space-xl); align-items: start; padding-bottom: var(--space-2xl); }
 .week-toc { position: sticky; top: 86px; align-self: start; }
 .week-toc-title { font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--color-text-faint); margin-bottom: 0.7rem; }
 .week-toc-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.12rem; }

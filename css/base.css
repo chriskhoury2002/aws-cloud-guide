@@ -8,6 +8,8 @@
 html {
     scroll-behavior: smooth;
     -webkit-text-size-adjust: 100%;
+    /* Global 1.25x scale: every rem-based size grows proportionally. */
+    font-size: 125%;
 }
 
 body {
@@ -15,7 +17,7 @@ body {
     min-height: 100dvh;
     font-family: var(--font-body);
     font-weight: 400;
-    font-size: 16px;
+    font-size: 1rem;
     line-height: 1.65;
     color: var(--color-text);
     background: var(--color-bg);
@@ -87,7 +89,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 
 .container {
     width: 100%;
-    max-width: 1160px;
+    max-width: 72.5rem;
     margin-inline: auto;
     padding-inline: clamp(1rem, 3vw, 2.25rem);
 }
@@ -156,7 +158,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 *::-webkit-scrollbar { width: 10px; height: 10px; }
 *::-webkit-scrollbar-thumb { background: var(--color-border-strong); border-radius: 10px; border: 3px solid transparent; background-clip: padding-box; }
 
-@media (max-width: 640px) { body { font-size: 15px; } }
+@media (max-width: 640px) { body { font-size: 0.95rem; } }
 
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after {
